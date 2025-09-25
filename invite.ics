@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+PRODID:-//Google Inc//Google Calendar 70.9054//EN
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:REQUEST
+BEGIN:VTIMEZONE
+TZID:Asia/Kolkata
+X-LIC-LOCATION:Asia/Kolkata
+BEGIN:STANDARD
+TZOFFSETFROM:+0530
+TZOFFSETTO:+0530
+TZNAME:GMT+5:30
+DTSTART:19700101T000000
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+DTSTART;TZID=Asia/Kolkata:20250717T153000
+DTEND;TZID=Asia/Kolkata:20250717T160000
+DTSTAMP:20250715T070126Z
+ORGANIZER;CN=Sagar Makhijani:mailto:hr@geta.ai
+UID:5c4o8nj6mitc3pnuaubpbd4r75@google.com
+ATTENDEE;CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=NEEDS-ACTION;RSVP=
+ TRUE;CN=Ashish Surve;X-NUM-GUESTS=0:mailto:ashish.surve@geta.ai
+ATTENDEE;CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=NEEDS-ACTION;RSVP=
+ TRUE;CN=pragatiupadhyayy@gmail.com;X-NUM-GUESTS=0:mailto:pragatiupadhyayy@g
+ mail.com
+ATTENDEE;CUTYPE=INDIVIDUAL;ROLE=REQ-PARTICIPANT;PARTSTAT=ACCEPTED;RSVP=TRUE
+ ;CN=Sagar Makhijani;X-NUM-GUESTS=0:mailto:hr@geta.ai
+X-GOOGLE-CONFERENCE:https://meet.google.com/mzh-dmay-yho
+X-MICROSOFT-CDO-OWNERAPPTID:-375733685
+CREATED:20250715T070122Z
+DESCRIPTION:<br><br>Dear Pragati Upadhyay\,<br><br><b>Greetings from Geta.a
+ i!!!</b><br><br>Thank you for connecting with <b>Geta</b>.<b>ai Labs</b> We
+  would like to go forward with your interview to know more about you.<br><b
+ r>Your<b> G-Meet Interview</b> is scheduled<b> </b>for<b> 17th July 2025\, 
+ at 03:30 PM</b><br><br><b>Designation: </b>AI Engineer<br><br><b>Company Na
+ me: </b>Geta.ai Labs<br><br><b>For more details visit</b> -  <u><u><u><u><u
+ ><u><u><u><u><u><u><u><u><u><u><u><a href="https://geta.ai/" target="_blank
+ "><u><u><u><u><u><u><u><u><u><u><u><u><u><u><u><u><u><u><u><u><u><u><u><u><
+ u><u><u><u><u><u><u><u><u><u><u><u><u><u><u><u><u><u>https://geta.ai/</u></
+ u></u></u></u></u></u></u></u></u></u></u></u></u></u></u></u></u></u></u><
+ /u></u></u></u></u></u></u></u></u></u></u></u></u></u></u></u></u></u></u>
+ </u></u></u></a></u></u></u></u></u></u></u></u></u></u></u></u></u></u></u
+ ></u><u><br></u><br><b>Please Acknowledge the same.</b>\n\n-::~:~::~:~:~:~:
+ ~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~::~:~::-\nJo
+ in with Google Meet: https://meet.google.com/mzh-dmay-yho\nOr dial: (US) +1
+  650-980-4564 PIN: 947606738#\nMore phone numbers: https://tel.meet/mzh-dma
+ y-yho?pin=8038210756137&hs=7\n\nLearn more about Meet at: https://support.g
+ oogle.com/a/users/answer/9282720\n\nPlease do not edit this section.\n-::~:
+ ~::~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:~:
+ :~:~::-
+LAST-MODIFIED:20250715T070125Z
+LOCATION:
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Interview Schedule || AI Engineer || Geta.ai Labs
+TRANSP:OPAQUE
+ATTACH;FILENAME=Pragati Upadhyay.pdf;FMTTYPE=application/pdf:https://drive.
+ google.com/open?id=1K_YdjhLafscVRC2UhlN1txo8yyB7RfuC
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hoocup.ai//Interview Scheduler//EN
+METHOD:REQUEST
+BEGIN:VEVENT
+UID:20250925T141000@hoocup.fun
+DTSTAMP:20250925T083000Z
+DTSTART;TZID=Asia/Kolkata:20250925T141000
+DTEND;TZID=Asia/Kolkata:20250925T150000
+SUMMARY:AI Intern Interview - Arshan Alam
+DESCRIPTION:Interview scheduled with Arshan Alam from 2:10 PM to 3:00 PM IST.\n
+ Hosted by Hoocup.ai (Hoocup.fun).\n
+ Join via Google Meet: https://meet.google.com/nzj-qwes-hvp
+ORGANIZER;CN=Hoocup.ai:mailto:work@hoocup.fun
+ATTENDEE;CN=Arshan Alam;RSVP=TRUE:mailto:arshan131004@gmail.com
+ATTENDEE;CN=Pragati (Interviewer);ROLE=REQ-PARTICIPANT:mailto:pragati@hoocup.fun
+ATTENDEE;CN=Hoocup.ai (Organizer);ROLE=REQ-PARTICIPANT:mailto:work@hoocup.fun
+LOCATION:Google Meet (https://meet.google.com/nzj-qwes-hvp)
+END:VEVENT
+END:VCALENDAR
